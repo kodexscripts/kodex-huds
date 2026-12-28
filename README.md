@@ -15,7 +15,7 @@
 
 [![KODEX HUD product showcase](https://dunb17ur4ymx4.cloudfront.net/packages/images/a195ec604d639b4d1f77eb0e2d9f85606b006ad1.png)](https://kodex-scripts.tebex.store/package/7920791)
 
-[Features](#key-features) • [Gallery](#product-gallery) • [Requirements](#requirements) • [Installation](#quick-installation) • [Support](#purchase--support)
+[Features](#key-features) • [Gallery](#product-gallery) • [Requirements](#requirements) • [Installation](#quick-installation) • [Documentation](#documentation) • [Support](#purchase--support)
 
 </div>
 
@@ -109,6 +109,17 @@ Replace `es_extended` with your framework resource for QB/Qbox; omit it for Stan
 | `/hudfix` | Recover HUD and NUI focus |
 | `/vehcontrols` / F6 | Vehicle controls |
 | `/jobs` / F7 | ESX multi-job switcher |
+
+## Documentation
+
+| Guide | Description |
+| :--- | :--- |
+| [Installation & upgrade](docs/INSTALLATION.md) | First-time setup, database tables and troubleshooting |
+| [Configuration reference](docs/CONFIGURATION.md) | Framework, branding, language, performance and module settings |
+| [Developer integrations & exports](docs/INTEGRATION.md) | Integrate AdvanceHUD with other FiveM resources |
+| [Importable RP profiles](profile.md) | Ready-to-import HUD layout presets |
+| [Full changelog](CHANGELOG.md) | Version history and release changes |
+| [Third-party notices](docs/THIRD_PARTY_NOTICES.md) | Attribution and license notices |
 
 ## What's new in v1.3.2
 
